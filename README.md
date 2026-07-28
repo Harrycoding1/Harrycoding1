@@ -1,106 +1,161 @@
 <div align="center">
 
-# 👋 Hey, I'm Huraira Mazhar
+# 👋 Hi, I'm Huraira Mazhar
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=8A2BE2&center=true&vCenter=true&width=800&lines=Software+Quality+Assurance+Engineer;Data+Analytics+Enthusiast;Frontend+Developer;Generative+AI+Explorer;Always+Learning+New+Technologies" />
+### 🚀 Full-Stack Developer | Space & Satellite Research Analyst | AI Enthusiast
 
-<br>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=900&lines=Full-Stack+Developer;Space+%26+Satellite+Research+Analyst;Data+Analytics+Enthusiast;Generative+AI+Developer;Software+Quality+Assurance+Learner"/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=8A2BE2&style=for-the-badge"/>
+<p>
+<img src="https://komarev.com/ghpvc/?username=Harrycoding1&label=Profile%20Views&color=6A5ACD&style=for-the-badge"/>
+</p>
 
 </div>
 
 ---
 
-# 🚀 About Me
-
-💻 Passionate about building reliable, high-quality software through effective testing.
+# 💫 About Me
 
 🎓 BS Information Technology Student
 
-🧪 Software Quality Assurance Engineer
+💼 Full-Stack Developer & Research Analyst at **NASTP – Space & Satellite Department**
 
-📊 Data Analytics Enthusiast
+📊 Passionate about Data Analytics, Artificial Intelligence, Cloud Computing and Software Engineering.
 
-🤖 Exploring Artificial Intelligence & Automation
+🌍 Experienced in Satellite Monitoring, Image Enhancement and Georeferencing.
 
-🌱 Currently Learning
-
-- Selenium
-- API Testing
-- Playwright
-- Automation Testing
-- Advanced SQL
-
-🎯 Career Goal
-
-Become a Senior Software Quality Assurance Engineer while expanding into AI-powered Quality Engineering.
+🧪 Currently expanding my expertise in **Software Quality Assurance**, **Automation Testing**, and **API Testing**.
 
 ---
 
-# 🌐 Connect With Me
+# 🚀 Current Focus
 
-<p align="center">
-
-<a href="YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="YOUR_PORTFOLIO">
-<img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge"/>
-</a>
-
-</p>
+- 🔹 Software Quality Assurance
+- 🔹 Selenium Automation
+- 🔹 API Testing
+- 🔹 Artificial Intelligence
+- 🔹 Machine Learning
+- 🔹 Data Analytics
+- 🔹 Cloud Computing (AWS)
 
 ---
 
 # 🛠 Tech Stack
 
-## Languages
+### Languages
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript"/>
-
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,dart,cs,mysql"/>
 </p>
 
-## Frontend
+### Frameworks & Libraries
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=html,css,react,flutter"/>
-
+<img src="https://skillicons.dev/icons?i=react,flutter,nodejs,firebase"/>
 </p>
 
-## Database
+### Tools
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=mysql,firebase"/>
-
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,aws"/>
 </p>
 
-## Testing & Tools
+### Data Science
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
-
-</p>
+- Power BI
+- Pandas
+- NumPy
+- Scikit-Learn
+- Streamlit
 
 ---
 
-# 📈 GitHub Statistics
+# 💼 Professional Experience
+
+### 🚀 Full-Stack Developer & Research Analyst
+**National Aerospace Science & Technology Park (NASTP)**
+
+- Full-Stack Web Development
+- Satellite Monitoring Systems
+- Geospatial Analysis
+- Image Enhancement
+- AI-based Georeferencing
+- Research & Development
+
+### 📊 Data Analyst Intern
+
+- Business Analytics
+- Reporting
+- Data Visualization
+
+### 💻 Junior IT Technician
+
+- Technical Support
+- Networking
+- System Maintenance
+
+---
+
+# 🚀 Featured Projects
+
+### 🌍 Universal Ground Station
+
+Mission Control Desktop Application
+
+- Electron.js
+- CesiumJS
+- Node.js
+- Chart.js
+
+---
+
+### 🛰 AI-Based Georeferencing System
+
+- Python
+- FastAPI
+- Rasterio
+- PyProj
+- Geopy
+
+---
+
+### 🤖 RAG Knowledge Assistant
+
+Retrieval-Augmented Generation using LLMs
+
+---
+
+### 💳 End-to-End Fraud Detection System
+
+Machine Learning Pipeline for Fraud Detection
+
+---
+
+### 🚨 Emergency & Safety Management App
+
+Flutter + Firebase
+
+- SOS Alerts
+- Live Location
+- Google Maps
+
+---
+
+### ♠ Poker Hand Prediction
+
+- Python
+- Scikit-Learn
+- Streamlit
+
+---
+
+# 📈 GitHub Stats
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Harrycoding1&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Harrycoding1&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -110,17 +165,17 @@ Become a Senior Software Quality Assurance Engineer while expanding into AI-powe
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harrycoding1&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📊 GitHub Activity Graph
+# 📊 Activity Graph
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harrycoding1&theme=tokyo-night"/>
 
 </p>
 
@@ -130,86 +185,46 @@ Become a Senior Software Quality Assurance Engineer while expanding into AI-powe
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&row=1&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Harrycoding1&theme=algolia&no-frame=true&row=1&column=7"/>
 
 </p>
-
----
-
-# 🚀 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🧪 OpenCart Testing Portfolio | Manual Testing Documentation, Test Cases, Bug Reports |
-| 🚨 Emergency & Safety Management App | Flutter Mobile Application |
-| 🏥 Smart Health Monitoring System | Database & Software Engineering Project |
-| 🌍 AI Georeferencing System | Satellite Image Processing |
-| 📊 Sales Dashboard Analysis | Python, Power BI & Excel |
-| 🤖 AI Recruitment Assistant | AI-powered Hiring Solution |
 
 ---
 
 # 📜 Certifications
 
-🏅 AWS Cloud Practitioner
-
-🏅 Microsoft Generative AI
-
-🏅 Data Analytics
+- ☁ AWS Cloud Practitioner
+- 🤖 Microsoft Generative AI
+- 📊 Data Analytics
 
 ---
 
-# 💡 Currently Working On
+# 🌐 Connect With Me
 
-✔ Manual Testing Portfolio
+<p>
 
-✔ Automation Testing
+<a href="https://www.linkedin.com/in/huraira-mazhar/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-✔ Selenium WebDriver
-
-✔ API Testing
-
-✔ SQL Practice
-
-✔ GitHub Projects
-
----
-
-# 📚 Currently Learning
-
-```
-Automation Testing
-Selenium
-Playwright
-API Testing
-JMeter
-Performance Testing
-CI/CD
-GitHub Actions
-```
-
----
-
-# ⚡ Fun Fact
-
-> **"Quality is never an accident; it is always the result of intelligent effort."**
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
+<a href="mailto:huraira8849@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </p>
 
 ---
 
+# 💡 Quote
+
+> **"Turning ideas into intelligent solutions through code, data, and innovation."**
+
+---
+
 <div align="center">
 
-### ⭐ If you like my work, consider giving a ⭐ to my repositories!
+### ⭐ Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6A5ACD&height=120&section=footer"/>
 
 </div>
